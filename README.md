@@ -1,22 +1,14 @@
+<p align="center">
+  <img width="100%" src="https://github.com/user-attachments/assets/7eacd6ce-025e-49e1-a568-50452b437146" alt="Pixel art cyber security banner" />
+</p>
+
 ### Hi there 👋
 
 Welcome to my repository of shitty code.
 
-### 📫 check me out on:
-- blog: [https://www.logoff.co.za](https://www.logoff.co.za)
-- CTF writeups: [CTF-Writeups](https://github.com/geoffchisnall/CTF-Writeups)
+I'm an ethical hacker, security researcher, and digital threat hunter. I break things in the name of research, follow curiosity into places it has absolutely no business being, and write code that occasionally works as intended. Occasionally.
 
-<!--
-**geoffchisnall/geoffchisnall** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🎤 Talks
+[▶ WHack A Phish](https://www.youtube.com/watch?v=_F4d34olRBk) — BSides Johannesburg 2025
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+*Curious by default.*
