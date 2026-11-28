@@ -1,5 +1,6 @@
 <p align="center">
-  <img width="100%" src="https://github.com/user-attachments/assets/7eacd6ce-025e-49e1-a568-50452b437146" alt="Pixel art cyber security banner" />
+  <img width="100%" src="https://github.com/user-attachments/assets/04583373-8648-4f56-b401-c6f47140dbb0" />
+" alt="Pixel art cyber security banner" />
 </p>
 
 ### Hi there 👋
